@@ -1,0 +1,44 @@
+:root{--purple:#8048ec;--purple-dark:#6d35d9;--lavender:#f4edff;--ink:#24212d;--muted:#8e899b;--line:#e9e3f2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:35px 18px 45px;background:#faf9fc;color:var(--ink);font-family:Inter,Arial,sans-serif}
+.page{width:min(100%,520px);margin:auto}
+.heading{text-align:center;margin:0 0 23px}
+.heading h1{font-size:clamp(22px,5vw,31px);line-height:1.1;color:#2875ef;font-weight:800;letter-spacing:-.7px;margin:0}
+.heading p{font-size:14px;font-weight:800;margin:7px 0 0}
+.example h2{text-align:center;font-size:14px;font-weight:800;margin:0 0 13px}
+.select-shell{position:relative;background:#fff;border-radius:14px;box-shadow:0 5px 18px #2b21400d}
+.basic-select{min-height:47px;padding:7px 39px 7px 9px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.chip-area{display:flex;align-items:center;gap:5px;flex:1;flex-wrap:wrap;min-width:0}
+.chip{display:inline-flex;align-items:center;gap:5px;border:0;border-radius:20px;padding:5px 9px;background:var(--purple);color:#fff;font:600 9px Inter,sans-serif;white-space:nowrap}
+.chip button{border:0;background:none;color:#fff;padding:0;line-height:1;cursor:pointer;font-size:10px}
+.chevron{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:25px;height:25px;border:0;border-radius:8px;background:#f3effb;color:var(--purple);cursor:pointer;display:grid;place-items:center;font-size:10px}
+.menu{position:absolute;z-index:10;top:calc(100% + 7px);left:0;right:0;background:#fff;border-radius:13px;padding:10px;box-shadow:0 12px 28px #26153c1c;border:1px solid #f0ebf7;max-height:300px;overflow:auto}
+.menu[hidden]{display:none}
+.search-box{height:35px;display:flex;align-items:center;gap:8px;padding:0 10px;border:1px solid #eee9f4;border-radius:8px;color:#9b91ac;margin-bottom:8px}
+.search-box i{font-size:11px}
+.search-box input{width:100%;border:0;outline:0;background:transparent;font:400 10px Inter;color:#383342}
+.basic-option{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:7px;font-size:10px;cursor:pointer}
+.basic-option:hover,.basic-option.selected{background:#f4efff;color:#6d35d9}
+.basic-option input{accent-color:var(--purple);margin:0}
+.follow{text-align:center;color:#2875ef;font-size:18px;font-weight:800;margin:22px 0}
+.premium-select{padding:8px 38px 8px 9px;border:1px solid #f1eafa;box-shadow:0 8px 23px #4e2a8a12}
+.premium-top{min-height:34px;display:flex;align-items:center;gap:5px}
+.premium-select>.chevron{right:8px}
+.premium-select.open>.premium-top .chevron{transform:translateY(-50%) rotate(180deg)}
+.premium-menu{padding:11px}
+.category-title{font-size:9px;font-weight:800;color:#9976d5;letter-spacing:.5px;text-transform:uppercase;padding:8px 2px 6px}
+.tech-option{display:flex;align-items:center;gap:9px;border:1px solid #eee9f5;border-radius:9px;padding:7px 9px;margin:0 0 6px;cursor:pointer;transition:.18s;background:#fff}
+.tech-option:hover{border-color:#cdb7f7;background:#fcfaff}
+.tech-option.selected{border-color:#c8a9fb;background:#f8f3ff;box-shadow:0 3px 9px #8852e515}
+.tech-icon{width:27px;height:27px;flex:0 0 27px;display:grid;place-items:center;border-radius:7px;background:#f0e8ff;color:#8b4be8;font-size:12px}
+.tech-copy{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;text-align:left}
+.tech-copy strong{font-size:10px;font-weight:700}
+.tech-copy small{font-size:8px;color:#9993a4}
+.check-mark{width:17px;height:17px;border:1px solid #ddd5e8;border-radius:5px;display:grid;place-items:center;color:transparent;font-size:9px}
+.tech-option.selected .check-mark{background:var(--purple);border-color:var(--purple);color:white}
+.menu-actions{display:flex;gap:9px;margin-top:10px;padding-top:9px;border-top:1px solid #f0edf4}
+.menu-actions button{height:33px;border:0;border-radius:8px;font:600 9px Inter;cursor:pointer}
+.clear-btn{flex:1;background:#f2f1f4;color:#6e6878}
+.apply-btn{flex:1.5;background:linear-gradient(110deg,#9a4cf0,#7139df);color:white;box-shadow:0 4px 10px #8248e633}
+footer{text-align:center;color:#2875ef;font-size:17px;font-weight:800;margin:23px 0 0}
+@media(max-width:420px){body{padding:27px 14px}.follow{font-size:16px}.menu{max-height:270px}}

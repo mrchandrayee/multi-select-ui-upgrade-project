@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi Select UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <h1>MULTI SELECT UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="example basic-example">
+      <h2>BASIC MULTI SELECT</h2>
+      <div class="basic-select select-shell" id="basic-select">
+        <div class="chip-area" id="basic-chips" aria-label="Selected technologies"></div>
+        <button class="chevron" type="button" aria-label="Toggle basic options"><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="basic-menu menu" hidden>
+          <label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input class="basic-search" type="search" placeholder="Search here..." aria-label="Search technologies"></label>
+          <div class="basic-options"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="follow">Follow For More UI Inspiration 🚀</div>
+
+    <section class="example premium-example">
+      <h2>PREMIUM MULTI SELECT</h2>
+      <div class="premium-select select-shell" id="premium-select">
+        <div class="premium-top">
+          <div class="chip-area" id="premium-chips" aria-label="Selected technologies"></div>
+          <button class="chevron" type="button" aria-label="Toggle premium options"><i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+        <div class="premium-menu menu" hidden>
+          <label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input class="premium-search" type="search" placeholder="Search tech..." aria-label="Search technologies"></label>
+          <div class="premium-options"></div>
+          <div class="menu-actions">
+            <button class="clear-btn" type="button"><i class="fa-regular fa-trash-can"></i> Clear</button>
+            <button class="apply-btn" type="button">Apply <i class="fa-solid fa-check"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>FOLLOW FOR MORE UI INSPIRATION 🚀</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
